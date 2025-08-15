@@ -1,0 +1,53 @@
+[
+  {
+    "id": "KUR-001",
+    "name": "Anarkali Kurti - Maroon",
+    "price": 1499,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "https://images.unsplash.com/photo-1606011334310-0242f6b1df6d?q=80&w=800&auto=format&fit=crop",
+    "description": "Flowy Anarkali kurti with gota patti work, rayon fabric."
+  },
+  {
+    "id": "KUR-002",
+    "name": "Straight Fit Kurti - Teal",
+    "price": 1199,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "image": "https://images.unsplash.com/photo-1612336307427-a23f3f2706e0?q=80&w=800&auto=format&fit=crop",
+    "description": "Office-wear straight kurti in cotton blend with side slits."
+  },
+  {
+    "id": "KUR-003",
+    "name": "A-Line Kurti - Mustard",
+    "price": 1399,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "https://images.unsplash.com/photo-1612336307413-0f6dd9990d73?q=80&w=800&auto=format&fit=crop",
+    "description": "Festive A-line kurti with block print; breathable cotton."
+  },
+  {
+    "id": "KUR-004",
+    "name": "Printed Kurti - Indigo",
+    "price": 999,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "image": "https://images.unsplash.com/photo-1544441892-0665a4a7b4b3?q=80&w=800&auto=format&fit=crop",
+    "description": "Indigo printed casual kurti, soft cambric cotton."
+  }
+]
